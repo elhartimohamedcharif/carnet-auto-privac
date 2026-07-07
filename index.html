@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Politique de Confidentialité - Carnet Auto</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --card-bg: rgba(30, 41, 59, 0.7);
+            --text-primary: #f8fafc;
+            --text-secondary: #94a3b8;
+            --accent-start: #3b82f6;
+            --accent-end: #8b5cf6;
+            --border-color: rgba(255, 255, 255, 0.1);
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            line-height: 1.6;
+            background-image: 
+                radial-gradient(circle at 15% 50%, rgba(59, 130, 246, 0.15), transparent 25%),
+                radial-gradient(circle at 85% 30%, rgba(139, 92, 246, 0.15), transparent 25%);
+            background-attachment: fixed;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 50px;
+            animation: fadeInDown 0.8s ease-out;
+        }
+
+        .app-name {
+            font-size: 3rem;
+            font-weight: 800;
+            margin: 0;
+            background: linear-gradient(135deg, var(--accent-start), var(--accent-end));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            letter-spacing: -1px;
+        }
+
+        .subtitle {
+            font-size: 1.1rem;
+            color: var(--text-secondary);
+            margin-top: 10px;
+            font-weight: 500;
+        }
+
+        .card {
+            background: var(--card-bg);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid var(--border-color);
+            border-radius: 24px;
+            padding: 40px 50px;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+            animation: fadeInUp 0.8s ease-out;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 30px 60px -15px rgba(0, 0, 0, 0.6);
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            color: #ffffff;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        h2::before {
+            content: '';
+            display: inline-block;
+            width: 8px;
+            height: 24px;
+            background: linear-gradient(to bottom, var(--accent-start), var(--accent-end));
+            border-radius: 4px;
+        }
+
+        p, ul {
+            color: var(--text-secondary);
+            margin-bottom: 20px;
+            font-size: 1.05rem;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+
+        .footer a {
+            color: var(--accent-start);
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        .footer a:hover {
+            color: var(--accent-end);
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 4px 12px;
+            background: rgba(59, 130, 246, 0.2);
+            color: #60a5fa;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        /* Animations */
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @media (max-width: 600px) {
+            .card {
+                padding: 30px 20px;
+            }
+            .app-name {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="header">
+            <span class="badge">Dernière mise à jour : 7 Juillet 2026</span>
+            <h1 class="app-name">Carnet Auto</h1>
+            <div class="subtitle">Politique de Confidentialité</div>
+        </div>
+
+        <div class="card">
+            <p><strong>Mohamed Charif El Harti</strong> a créé l'application <strong>Carnet Auto</strong> en tant qu'application gratuite (Free). Ce service est fourni gratuitement et est conçu pour être utilisé tel quel.</p>
+            <p>Cette page est utilisée pour informer les visiteurs de mes politiques concernant la collecte, l'utilisation et la divulgation d'informations personnelles si quelqu'un décide d'utiliser mon service.</p>
+
+            <h2>1. Collecte et Utilisation des Données</h2>
+            <p>L'application <strong>Carnet Auto</strong> est une application fonctionnant <strong>100% hors-ligne</strong> (offline). Par conséquent :</p>
+            <ul>
+                <li><strong>Aucune donnée personnelle n'est collectée</strong>, transmise, ou stockée sur des serveurs externes.</li>
+                <li>Toutes les informations que vous saisissez (véhicules, kilométrages, historiques d'entretien) sont enregistrées <strong>uniquement et localement</strong> dans la mémoire de votre propre appareil.</li>
+                <li>L'application n'utilise aucun outil de suivi analytique (tracking) ni aucun service tiers de collecte de données.</li>
+            </ul>
+
+            <h2>2. Autorisations demandées (Permissions)</h2>
+            <p>L'application peut nécessiter certaines autorisations pour fonctionner correctement, notamment :</p>
+            <ul>
+                <li><strong>Stockage (Fichiers et médias) :</strong> Utilisé uniquement pour vous permettre de sauvegarder (exporter) et de restaurer (importer) vos données sous forme de fichier JSON sur votre propre appareil. Ces fichiers ne quittent jamais votre téléphone.</li>
+            </ul>
+
+            <h2>3. Partage d'informations avec des Tiers</h2>
+            <p>Puisque l'application ne collecte et ne transmet aucune donnée sur Internet, <strong>absolument aucune donnée n'est partagée, vendue ou louée à des tiers</strong>.</p>
+
+            <h2>4. Sécurité</h2>
+            <p>La sécurité de vos données est garantie par la sécurité native de votre appareil (Android). Tant que votre téléphone est protégé, vos données d'entretien le sont aussi, puisqu'elles ne le quittent jamais.</p>
+
+            <h2>5. Confidentialité des Enfants</h2>
+            <p>Ces Services ne s'adressent à personne de moins de 13 ans. Je ne collecte sciemment aucune information personnellement identifiable auprès d'enfants de moins de 13 ans. Dans le cas où je découvre qu'un enfant de moins de 13 ans m'a fourni des informations personnelles, je les supprime immédiatement de nos serveurs. Si vous êtes un parent ou un tuteur et que vous savez que votre enfant nous a fourni des informations personnelles, veuillez me contacter afin que je puisse faire les actions nécessaires.</p>
+
+            <h2>6. Modifications de cette Politique</h2>
+            <p>Je peux mettre à jour notre politique de confidentialité de temps à autre. Ainsi, il vous est conseillé de revoir cette page périodiquement pour tout changement. Je vous informerai de tout changement en publiant la nouvelle politique de confidentialité sur cette page.</p>
+
+            <h2>7. Nous Contacter</h2>
+            <p>Si vous avez des questions ou des suggestions concernant ma politique de confidentialité, n'hésitez pas à me contacter via mon compte GitHub : <a href="https://github.com/elhartimohamedcharif" target="_blank">@elhartimohamedcharif</a>.</p>
+        </div>
+
+        <div class="footer">
+            &copy; 2026 Mohamed Charif El Harti. Tous droits réservés.<br>
+            Application Carnet Auto pour Android.
+        </div>
+    </div>
+
+</body>
+</html>
